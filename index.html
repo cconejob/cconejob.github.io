@@ -399,10 +399,10 @@ footer{padding:40px 0;text-align:center;font-size:.85rem;color:var(--muted);bord
 <footer id="foot"></footer>
 <div id="lb" role="dialog" aria-modal="true"><button aria-label="×">×</button><img alt=""><p></p></div>
 
-<script src="data.js?v=20261124i"></script>
-<script src="i18n/es.js?v=20261124i"></script>
-<script src="i18n/en.js?v=20261124i"></script>
-<script src="i18n/ca.js?v=20261124i"></script>
+<script src="data.js?v=20261209a"></script>
+<script src="i18n/es.js?v=20261209a"></script>
+<script src="i18n/en.js?v=20261209a"></script>
+<script src="i18n/ca.js?v=20261209a"></script>
 <script>
 (function(){
 var D=window.DATA, VIEWS=['inicio','docencia','investigacion','profesional','formacion'];
@@ -494,7 +494,7 @@ function vTeach(){
   var s6=head('06',f.title)+'<div class="cards c2"><div class="card reveal"><span class="tag">'+f.done.tag+'</span><h3>'+f.done.title+'</h3><p class="note" style="margin-top:0">'+f.done.meta+'</p><p class="m">'+f.done.p+'</p></div>'+
     '<div class="card reveal"><span class="tag warm">'+f.cur.tag+'</span><h3>'+f.cur.title+'</h3><p class="m">'+f.cur.p+'</p><div class="chips">'+f.cur.chips.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div></div></div>'+
     '<div class="card reveal" style="margin-top:18px"><span class="tag">'+f.tut.tag+'</span><div class="split" style="margin-top:6px;gap:28px"><div><div class="stats" style="margin-top:6px;grid-template-columns:repeat(3,1fr)">'+f.tut.stats.map(function(s){return '<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join('')+'</div><p class="m" style="margin-top:16px">'+f.tut.p+'</p></div>'+
-    '<div><h3 style="font-size:1.06rem">'+f.tut.compTitle+'</h3><div class="chips">'+f.tut.chips.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><div class="callout" style="margin-top:18px"><b>'+f.tut.next.b+'</b> '+f.tut.next.p+'</div></div></div></div>';
+    '<div><h3 style="font-size:1.06rem">'+f.tut.compTitle+'</h3><div class="chips">'+f.tut.chips.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><div class="callout" style="margin-top:18px"><b>'+f.tut.next.b+'</b> '+f.tut.next.p+'</div></div></div></div>'+'<h3 class="reveal" style="margin-top:34px">'+f.tut.current.title+'</h3><div class="cards c2" style="margin-top:14px">'+f.tut.current.items.map(function(x){return '<div class="card reveal"><span class="tag">'+x.tag+'</span><h3 style="font-size:1.05rem;line-height:1.4">'+x.title+'</h3><p class="m" style="margin:0">'+x.p+'</p></div>'}).join('')+'</div>';
   h+=sec('d-formacion',f.short,s6,false);
   var g=X.s7;
   var s7=head('07',g.title)+'<div class="cards c2"><div class="card reveal"><span class="tag">'+g.strengths.tag+'</span><ul style="margin:6px 0 0;padding-left:20px;color:var(--ink-2)">'+g.strengths.items.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'+
